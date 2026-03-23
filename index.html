@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Custom T-Shirt</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    
+     <div class="controls">
+      <h2>Customize T-Shirt</h2>
+      <label>Enter Text:</label>
+    <input 
+  type="text" 
+  id="textInput" 
+  placeholder="Enter your custom text..." 
+  maxlength="9"
+/>
+    </div>
+
+     <div class="preview">
+      <div class="tshirt">
+        <img src="tshirt.webp" alt="T-Shirt"/>
+        <div class="text-overlay" id="previewText">
+          Your Text
+        </div>
+      </div>
+    </div>
+  </div>
+<script src="script.js"></script>
+</body>
+</html>
